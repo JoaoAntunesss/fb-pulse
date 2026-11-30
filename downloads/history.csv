@@ -270,8 +270,11 @@ date,app,tag,asset,asset_id,count
 2026-11-29,Freezer,v1.7,freezer.apk,752817380,7
 2026-11-29,Freezer,v1.8,freezer.apk,752898966,14
 2026-11-30,AWplayer,latest,AntunesPlayer-instalador.exe,806589229,0
+2026-11-30,AWplayer,latest,AntunesPlayer-instalador.exe,813189140,0
 2026-11-30,AWplayer,latest,AntunesPlayer-portatil.exe,806589231,0
+2026-11-30,AWplayer,latest,AntunesPlayer-portatil.exe,813189138,0
 2026-11-30,AWplayer,latest,AntunesPlayer.apk,806592451,4
+2026-11-30,AWplayer,latest,AntunesPlayer.apk,813195829,6
 2026-11-30,Cockpit,build,cockpit-build.apk,752895971,1
 2026-11-30,Cockpit,v1.3,cockpit.apk,674587605,7
 2026-11-30,Cockpit,v1.5,cockpit.apk,674613838,8
@@ -285,4 +288,4 @@ date,app,tag,asset,asset_id,count
 2026-11-30,Freezer,v1.5,freezer.apk,728533459,7
 2026-11-30,Freezer,v1.6,freezer.apk,740521475,9
 2026-11-30,Freezer,v1.7,freezer.apk,752817380,7
-2026-11-30,Freezer,v1.8,freezer.apk,752898966,14
+2026-11-30,Freezer,v1.8,freezer.apk,752898966,15
