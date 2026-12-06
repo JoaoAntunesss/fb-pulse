@@ -6,7 +6,7 @@ Atualizado a 2026-12-06 (contagem do GitHub, de 2 em 2 horas).
 |---|---:|---:|---:|
 | AWplayer | 29 | +12 | - |
 | Cockpit | 68 | +2 | - |
-| Freezer | 46 | +2 | - |
+| Freezer | 47 | +3 | - |
 
 Inclui os teus próprios downloads e as atualizações feitas dentro das apps.
 
@@ -14,7 +14,7 @@ Inclui os teus próprios downloads e as atualizações feitas dentro das apps.
 
 | Dia | AWplayer | Cockpit | Freezer |
 |---|---:|---:|---:|
-| 2026-12-06 | 29 | 68 | 46 |
+| 2026-12-06 | 29 | 68 | 47 |
 | 2026-12-05 | 29 | 68 | 46 |
 | 2026-12-04 | 28 | 67 | 45 |
 | 2026-12-03 | 28 | 67 | 45 |
