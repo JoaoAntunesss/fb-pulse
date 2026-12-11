@@ -486,6 +486,7 @@ date,app,tag,asset,asset_id,count
 2026-12-11,Cockpit,v2.2,cockpit.apk,752549839,5
 2026-12-11,Cockpit,v2.3,cockpit.apk,752826393,6
 2026-12-11,Cockpit,v2.4,cockpit.apk,752895184,17
+2026-12-11,Freezer,v1.10,freezer.apk,865126442,3
 2026-12-11,Freezer,v1.4,freezer.apk,728456317,7
 2026-12-11,Freezer,v1.5,freezer.apk,728533459,7
 2026-12-11,Freezer,v1.6,freezer.apk,740521475,9
@@ -494,4 +495,4 @@ date,app,tag,asset,asset_id,count
 2026-12-11,Freezer,v1.9,freezer.apk,851331454,2
 2026-12-11,Freezer,v1.9.1,freezer.apk,851372369,2
 2026-12-11,Freezer,v1.9.2,freezer.apk,851409051,2
-2026-12-11,Freezer,v1.9.3,freezer.apk,851474028,4
+2026-12-11,Freezer,v1.9.3,freezer.apk,851474028,6
