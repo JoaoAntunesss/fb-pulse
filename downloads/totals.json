@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "apps": {
   "AWplayer": {
    "total": 41,
-   "last7": 6
+   "last7": 5
   },
   "Cockpit": {
    "total": 71,
@@ -11,7 +11,7 @@
   },
   "Freezer": {
    "total": 65,
-   "last7": 6
+   "last7": 1
   }
  }
 }
