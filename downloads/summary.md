@@ -1,10 +1,10 @@
 # Downloads das apps
 
-Atualizado a 2026-12-21 (contagem do GitHub, de 2 em 2 horas).
+Atualizado a 2026-12-22 (contagem do GitHub, de 2 em 2 horas).
 
 | App | Total | Últimos 7 dias | Últimos 30 dias |
 |---|---:|---:|---:|
-| AWplayer | 44 | +4 | +33 |
+| AWplayer | 46 | +5 | +34 |
 | Cockpit | 71 | +0 | +41 |
 | Freezer | 65 | +0 | +49 |
 
@@ -14,6 +14,7 @@ Inclui os teus próprios downloads e as atualizações feitas dentro das apps.
 
 | Dia | AWplayer | Cockpit | Freezer |
 |---|---:|---:|---:|
+| 2026-12-22 | 46 | 71 | 65 |
 | 2026-12-21 | 44 | 71 | 65 |
 | 2026-12-20 | 44 | 71 | 65 |
 | 2026-12-19 | 44 | 71 | 65 |
