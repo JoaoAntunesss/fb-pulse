@@ -4,9 +4,9 @@ Atualizado a 2026-12-30 (contagem do GitHub, de 2 em 2 horas).
 
 | App | Total | Últimos 7 dias | Últimos 30 dias |
 |---|---:|---:|---:|
-| AWplayer | 155 | +108 | +129 |
-| Cockpit | 164 | +90 | +98 |
-| Freezer | 144 | +75 | +99 |
+| AWplayer | 173 | +126 | +147 |
+| Cockpit | 173 | +99 | +107 |
+| Freezer | 153 | +84 | +108 |
 
 Inclui os teus próprios downloads e as atualizações feitas dentro das apps.
 
@@ -14,7 +14,7 @@ Inclui os teus próprios downloads e as atualizações feitas dentro das apps.
 
 | Dia | AWplayer | Cockpit | Freezer |
 |---|---:|---:|---:|
-| 2026-12-30 | 155 | 164 | 144 |
+| 2026-12-30 | 173 | 173 | 153 |
 | 2026-12-29 | 145 | 154 | 138 |
 | 2026-12-28 | 118 | 118 | 108 |
 | 2026-12-27 | 76 | 99 | 87 |
